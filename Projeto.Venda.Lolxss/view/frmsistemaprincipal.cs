@@ -1,4 +1,6 @@
 ﻿using Projeto.Venda.Lolxss.Controle;
+using Projeto.Venda.Lolxss.controller;
+using Projeto.Venda.Lolxss.model;
 using Projeto.Venda.Lolxss.model;
 using System;
 using System.Collections.Generic;
@@ -8,7 +10,6 @@ using System.Drawing;
 using System.Runtime.Intrinsics.Arm;
 using System.Text;
 using System.Windows.Forms;
-using Projeto.Venda.Lolxss.model;
 namespace Projeto.Venda.Lolxss.view
 
 {
@@ -34,6 +35,11 @@ namespace Projeto.Venda.Lolxss.view
             {
                 this.btncadfuncionario.Visible = false;
             }
+            ADM = Controle.UsuarioAdministrador();
+            if (!ADM)
+            {
+                this.btnrelatorio.Visible = false;
+            }
 
 
             lblnome.Text = Controle.UsuarioAutenticado()?.nome ?? "";
@@ -54,7 +60,7 @@ namespace Projeto.Venda.Lolxss.view
 
             painelprincipal.Controls.Add(formulario);
             formulario.Show();
-          
+
         }
 
         private void btncadfuncionario_Click(object sender, EventArgs e)
@@ -90,6 +96,15 @@ namespace Projeto.Venda.Lolxss.view
             CadastroVenda frm = new CadastroVenda();
             ExibirFrm(frm);
             lblnome.Visible = false;
+        }
+
+        private void btnrelatorio_Click(object sender, EventArgs e)
+        {
+            Relatorio relatorio = new Relatorio();
+            ControleVenda vendaControle = new ControleVenda();
+            List<Vendas> lista = vendaControle.listarVendas(10, 2026);
+            var documento = relatorio.gerarRelatorioMensal(lista);
+            relatorio.salvarPdf(documento);
         }
     }
 }

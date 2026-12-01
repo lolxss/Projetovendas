@@ -40,6 +40,7 @@
             usuario = new Button();
             cad_venda = new Button();
             lblnome = new Label();
+            btnrelatorio = new Button();
             panel1.SuspendLayout();
             painelprincipal.SuspendLayout();
             SuspendLayout();
@@ -162,11 +163,23 @@
             lblnome.TabIndex = 7;
             lblnome.Text = ".";
             // 
+            // btnrelatorio
+            // 
+            btnrelatorio.Location = new Point(264, 36);
+            btnrelatorio.Name = "btnrelatorio";
+            btnrelatorio.Size = new Size(115, 56);
+            btnrelatorio.TabIndex = 8;
+            btnrelatorio.Text = "gerar relatorio";
+            btnrelatorio.TextAlign = ContentAlignment.MiddleRight;
+            btnrelatorio.UseVisualStyleBackColor = true;
+            btnrelatorio.Click += btnrelatorio_Click;
+            // 
             // FrmSistemaPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1189, 961);
+            Controls.Add(btnrelatorio);
             Controls.Add(lblnome);
             Controls.Add(sair);
             Controls.Add(lblTitulo);
@@ -199,5 +212,6 @@
         private Button cad_venda;
         private Label lblTitulo;
         private Label lblnome;
+        private Button btnrelatorio;
     }
 }

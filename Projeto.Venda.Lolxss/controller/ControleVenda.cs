@@ -1,17 +1,23 @@
 ﻿using Projeto.Venda.Lolxss.model;
+using Projeto.Venda.Lolxss.repository;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
+
+
 namespace Projeto.Venda.Lolxss.Controle
 {
+    
     internal class ControleVenda
     {
+        RepositorioVenda venda;
         ControleFuncionario ControleFuncionario;
 
-            public ControleVenda()
+        public ControleVenda()
         {
             ControleFuncionario = new ControleFuncionario();
+            venda = new RepositorioVenda();
         }
 
         public bool cadastrarVenda(List<Item>itens)
@@ -31,5 +37,17 @@ namespace Projeto.Venda.Lolxss.Controle
             };
             return true;
         }
+
+        public List<Vendas> listarVendas(int mes, int ano)
+        {
+            if (mes < 1 || mes > 12)
+            {
+                throw new Exception("Mês inválido. O mês deve estar entre 1 e 12.");
+            }
+            return venda.listarVendas(mes, ano);
+
+        }
+
+
     }
 }

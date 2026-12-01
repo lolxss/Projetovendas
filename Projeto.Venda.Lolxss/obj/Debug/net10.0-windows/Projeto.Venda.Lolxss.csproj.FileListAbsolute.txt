@@ -51,3 +51,4 @@ C:\Users\denis.mssvezu\source\repos\Projeto.Venda.Lolxss\Projeto.Venda.Lolxss\bi
 C:\Users\denis.mssvezu\source\repos\Projeto.Venda.Lolxss\Projeto.Venda.Lolxss\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
 C:\Users\denis.mssvezu\source\repos\Projeto.Venda.Lolxss\Projeto.Venda.Lolxss\bin\Debug\net10.0-windows\Superpower.dll
 C:\Users\denis.mssvezu\source\repos\Projeto.Venda.Lolxss\Projeto.Venda.Lolxss\bin\Debug\net10.0-windows\.env
+C:\Users\denis.mssvezu\source\repos\Projeto.Venda.Lolxss\Projeto.Venda.Lolxss\obj\Debug\net10.0-windows\Projeto.Venda.Lolxss.view.relatorio.resources

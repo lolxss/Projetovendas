@@ -53,6 +53,7 @@
             txtpassword.PasswordChar = '*';
             txtpassword.Size = new Size(138, 23);
             txtpassword.TabIndex = 1;
+            txtpassword.KeyPress += txtpassword_KeyPress;
             // 
             // button1
             // 

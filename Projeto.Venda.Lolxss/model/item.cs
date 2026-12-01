@@ -12,7 +12,7 @@ namespace Projeto.Venda.Lolxss.model
         public int quantidade { get; set; }
         public int preco { get; set; }
 
-        public string nome_produto { get; set; }
+        public string NomeProduto { get; set; }
         public string marca_produto { get; set; }
 
 

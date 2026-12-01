@@ -38,5 +38,13 @@ namespace Projeto.Venda.Lolxss.view
             }
 
         }
+
+        private void txtpassword_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if(e.KeyChar == (char)Keys.Enter)
+            {
+                btn_entrar(this, EventArgs.Empty);
+            }
+        }
     }
 }

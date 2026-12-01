@@ -60,5 +60,70 @@ namespace Projeto.Venda.Lolxss.repository
             
             };
         }
+
+        public List<Vendas> listarVendas(int mes, int ano)
+        {
+            DateTime dataInicial = new DateTime(ano, mes, 1);
+            DateTime dataFinal = dataInicial.AddMonths(1);
+
+            string sql = @"SELECT 
+                venda.*,
+                funcionario.nome AS nome_funcionario,
+                itens.*,
+                produtos.nome, produtos.marca
+            FROM venda
+            JOIN funcionario
+	            ON funcionario.id_funcionario = venda.id_funcionario
+            JOIN itens
+	            ON itens.cod_venda = venda.cod_venda
+            JOIN produtos
+	            ON produtos.cod_prod = itens.cod_prod
+            WHERE venda.data >= @dataInicial AND venda.data < @dataFinal
+            ORDER BY venda.data, venda.cod_venda, produtos.cod_prod;";
+
+
+            using MySqlConnection conexao = BancoDeDados.Conexao();
+            using MySqlCommand comando = new MySqlCommand(sql, conexao);
+            comando.Parameters.AddWithValue("@dataInicial", dataInicial);
+            comando.Parameters.AddWithValue("@dataFinal", dataFinal);
+
+
+            MySqlDataReader cursor = comando.ExecuteReader();
+            List<Vendas> listadevendas = new List<Vendas>();
+            while(cursor.Read())
+            {
+                int cod_venda = cursor.GetInt32("cod_venda");
+                Vendas? venda = listadevendas.Find(v => v.cod_venda == cod_venda);
+                if(venda == null)
+                {
+                    venda = new Vendas
+                    {
+                        cod_venda = cursor.GetInt32("cod_venda"),
+                        id_funcionario = cursor.GetInt32("id_funcionario"),
+                        data = cursor.GetDateTime("data"),
+                        nome_funcionario = cursor.GetString("nome_funcionario")
+                    };
+                    listadevendas.Add(venda);
+                }
+                if (!cursor.IsDBNull(cursor.GetOrdinal("cod_itens")))
+                {
+                    Item item = new Item
+                    {
+                        cod_itens = cursor.GetInt32("cod_itens"),
+                        cod_venda = cod_venda,
+                        cod_prod = cursor.GetInt32("cod_prod"),
+                        quantidade = cursor.GetInt32("quantidade"),
+                        preco = cursor.GetInt32("preco"),
+                        NomeProduto = cursor.GetString("nome"),
+                        marca_produto = cursor.GetString("marca"),
+                    };
+                    venda.itens.Add(item);
+                }
+               
+            }
+            return listadevendas;
+        }
+
+        
     }
 }

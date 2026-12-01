@@ -22,5 +22,8 @@
     <Compile Update="view\FrmPerfilUsuario.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="view\relatorio.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

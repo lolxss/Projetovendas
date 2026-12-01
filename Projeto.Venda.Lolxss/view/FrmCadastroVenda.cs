@@ -115,7 +115,7 @@ namespace Projeto.Venda.Lolxss.view
                 Item novoitem = new Item
                 {
                     cod_prod = produto.cod_prod,
-                    nome_produto = produto.nome,
+                    NomeProduto = produto.nome,
                     preco = produto.preco,
                     quantidade = quantidade,
                     marca_produto = produto.marca,
