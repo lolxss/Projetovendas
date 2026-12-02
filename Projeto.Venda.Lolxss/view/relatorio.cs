@@ -24,8 +24,8 @@ namespace Projeto.Venda.Lolxss.view
 
         private void gerarrelatorio_Click(object sender, EventArgs e)
         {
-            int mes = Convert.ToInt32(this.lblmes.Text);
-            int ano = Convert.ToInt32(this.lblano.Text);
+            int mes = Convert.ToInt32(this.mes.Text);
+            int ano = Convert.ToInt32(this.ano.Text);
             try
             {
                 List<Vendas> lista = controleVenda.listarVendas(mes, ano);

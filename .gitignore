@@ -345,6 +345,11 @@ __pycache__/
 *.odx.cs
 *.xsd.cs
 
+.vs/**
+Projeto.Venda.Lolxss/bin/**
+Projeto.Venda.Lolxss/obj/**
+Projeto.Venda.Lolxss/.env
+
 # OpenCover UI analysis results
 OpenCover/
 

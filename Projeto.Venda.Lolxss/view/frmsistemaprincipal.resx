@@ -121,7 +121,7 @@
   <data name="btncadfuncionario.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6AAAAOgBhtX2rwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAJmSURBVFhH1ZdL
+        5gAAAOYBIly6UQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAJmSURBVFhH1ZdL
         qE1RHMZ/HnknilLIo4iivAaKlDxKMhUTikgyIMVEGRgoBghFCgOPFBkZiJRkopQoj4kiJkS3S96vvuvb
         Wv537XPPuWffI199nbP+j/X999rrteE/w1BgFNA7OnoSQ4DdwFPgp/kOOA9Mi8FVYwLwOBGO/AysiUlV
         YRDwMCMa+Q1YGJOrwI6MWBkfAL1iB83ifkaoFmfGDppBHw9tFKnFtbGTZtAf+JERqcUNsZNm8TwjUouV
@@ -138,7 +138,7 @@
   <data name="cad_prod.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6AAAAOgBhtX2rwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAALYSURBVFhHtZdJ
+        5gAAAOYBIly6UQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAALYSURBVFhHtZdJ
         yI1hFMd/xpCZlZJpR8qwVSJbZcHWQuYiJErhQ8rCwspUylrGxIIFQsYiGYsybRAZMmXsr/9bb+eee+97
         3e879e977nnP+Z/zPuc8530+aF0GA/OAA8AzQ2vp9KxLZAKwHjgLfAf+1MFP4CawA5gGdItEVaU/MBvY
         B7xIAlXFa+AQMB8YGoNk0gNY4G2NZO1CnOJWjBqZCVwANgBTvHVjgcXASeBbQtgMP4BLLt1UoLu5FUOx
@@ -157,7 +157,7 @@
   <data name="usuario.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6AAAAOgBhtX2rwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAF4SURBVFhH7Za5
+        5gAAAOYBIly6UQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAF4SURBVFhH7Za5
         SsVQFEWX4IBa6Hc4lIKVYOlniLV+hWClOKFoY+c3KA5YiGCt9iJo74A2irIhgmxOXpKbKzYuWBBecvbJ
         y73v5EFzxoE14Bp4KdTxKjDmF+ekD9gCPoDPEt+BTaDXi9ui5qdBwzJPct/EdtCkyg0PSUVr3umxl6nl
         GPWwFLThPLyuKx6Wwk0QXNcrD0vhOQiu65OHpaAQD67ro4el8OdLoAnnwXVd9rAUNF71k/LwKlUz4mGp
@@ -170,7 +170,7 @@
   <data name="cad_venda.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6AAAAOgBhtX2rwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAPASURBVFhHvZdX
+        5gAAAOYBIly6UQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAPASURBVFhHvZdX
         yF1FFIU/SyxoMFZUsMYSFQu2WEkMBgnRB8GGECwoitiwx16wJ6IQe2yg2LArFhAsWJ4EK2qwxN590AcF
         QfnCmrhzvDe58t/8Cw5n9pmZO3t2WXtfGBw7AfcB+3YnRgtPAxcDH3cnliaWAZbL+FHgBeAvYLXOui62
         A17Ls2N3EngQ2KL7sYvVgXnAl8DGwG3AtcDLwElxRX3WLnvPAGYBVwDnle9HAZvlN9vF+mJn4NWY/dYc
@@ -188,6 +188,18 @@
         jx8Ae6RVM4a+iDt74iDg8fQB+trIlgNqF/R/nvbvyIC1m94I2AF4v3PuQpyY/FfDvROEbu52NIM+Fi7h
         7b2Qf1ak9tonLAI11ERHpIt1Y2s2RgKrq5adDtwf3uiLbdNYqn1rNEYK40hWvDfENeYfg1r222F69ukA
         AAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnrelatorio.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        gwAAAIMBYu+7WgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAFcSURBVFhH7Ze7
+        LgVRFIY/QTiJJ1B4A51OywucREShI6IRncQD6PSn1hAtHgCtRNCIW8QDEA0Kt6xkJhnLmpm996yEYv7k
+        K07O3v/6zk7mcuCfpQ9YAW6Ar0Tus64xoF/112bVKIwlF5gHdoABNaMyd0ZhLEUB+bwLDKo5ZuS4Po3C
+        WLSAsAcMqXm/Ikely1KwBIQDYFjN/BEvgYesb9b4br/qJLwE3oFRXR4SLwHhFJgBpgwm9OA8ngJVHOvB
+        eVqBVqBK4AV4jKTsrhotcAl09OKAdI2uJIFnYCG7rmPYMrqSBLyJFngFNoC1ANYDHunRAud6YU02jY5G
+        AsItcBLAGfBh7G8s8GZcZmU8GfsbCVwBI3pxTZaNnmQB+UVzxmO1jGlg2+hJFvCmFSgV8Hotr+NQDy7m
+        2tjgTU8PLWbJ2OCJ3E/G9dBi5M/pInCRvV7rglTkfeIImNQD/zzfPoCM2e0yGf4AAAAASUVORK5CYII=
 </value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">

@@ -34,17 +34,9 @@ namespace Projeto.Venda.Lolxss.view
             if (!ADM)
             {
                 this.btncadfuncionario.Visible = false;
-            }
-            ADM = Controle.UsuarioAdministrador();
-            if (!ADM)
-            {
                 this.btnrelatorio.Visible = false;
             }
-
-
-            lblnome.Text = Controle.UsuarioAutenticado()?.nome ?? "";
-
-
+             lblnome.Text = Controle.UsuarioAutenticado()?.nome ?? "";
         }
         private void ExibirFrm(Form formulario)
         {
@@ -100,11 +92,9 @@ namespace Projeto.Venda.Lolxss.view
 
         private void btnrelatorio_Click(object sender, EventArgs e)
         {
-            Relatorio relatorio = new Relatorio();
-            ControleVenda vendaControle = new ControleVenda();
-            List<Vendas> lista = vendaControle.listarVendas(10, 2026);
-            var documento = relatorio.gerarRelatorioMensal(lista);
-            relatorio.salvarPdf(documento);
+            relatorio frm = new relatorio();
+            ExibirFrm(frm);
+            lblnome.Visible = false;
         }
     }
 }

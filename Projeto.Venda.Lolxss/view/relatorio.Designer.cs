@@ -31,8 +31,6 @@
             mes = new TextBox();
             ano = new TextBox();
             gerarrelatorio = new Button();
-            lblmes = new Label();
-            lblano = new Label();
             SuspendLayout();
             // 
             // mes
@@ -59,31 +57,11 @@
             gerarrelatorio.UseVisualStyleBackColor = true;
             gerarrelatorio.Click += gerarrelatorio_Click;
             // 
-            // lblmes
-            // 
-            lblmes.AutoSize = true;
-            lblmes.Location = new Point(224, 137);
-            lblmes.Name = "lblmes";
-            lblmes.Size = new Size(10, 15);
-            lblmes.TabIndex = 3;
-            lblmes.Text = ".";
-            // 
-            // lblano
-            // 
-            lblano.AutoSize = true;
-            lblano.Location = new Point(434, 137);
-            lblano.Name = "lblano";
-            lblano.Size = new Size(10, 15);
-            lblano.TabIndex = 4;
-            lblano.Text = ".";
-            // 
             // relatorio
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(lblano);
-            Controls.Add(lblmes);
             Controls.Add(gerarrelatorio);
             Controls.Add(ano);
             Controls.Add(mes);
@@ -98,7 +76,5 @@
         private TextBox mes;
         private TextBox ano;
         private Button gerarrelatorio;
-        private Label lblmes;
-        private Label lblano;
     }
 }
